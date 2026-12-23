@@ -36,4 +36,5 @@ vectors a port must reproduce, integer for integer.
 
 ## License
 
-TBD.
+MIT. See [LICENSE](LICENSE). The core is genuinely public work:
+anyone may use, vendor, or port it, including commercially.
