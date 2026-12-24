@@ -38,6 +38,24 @@ Standard sizes are 0, 1, 2. Directed step counts: max_size 1 → 124
 (62 axes × 2 sizes); max_size 2 → 186 (62 × 3). `max_size` is a
 parameter, default 2.
 
+## Direction names (Zomod/Zomic indexing)
+
+Every directed strut axis has a name from Will Ackel's Zomod
+direction indexing, still used by vZome's Zomic scripting: a shape
+letter (P = pentagon/red, T = triangle/yellow, R = rectangle/blue),
+an axis index (P 0–5, T 0–9, R 0–14), and a sign; the antipode is
+the same index with opposite sign. In Zomod script syntax a step is
+shape+index+sign+length (e.g. `R14+1`, `R13-1`); on the key chart
+it is sign+index (e.g. `R+14`). Zomod length 1/2/3 is
+short/medium/long and maps to sizes 0/1/2 (`size = length − 1`).
+In this frame R2 = +X, R5 = +Y, R13 = +Z. A cycle of keys therefore
+has a boundary word of direction names, e.g. a dodecahedron face is
+`R14+1 R12+1 R10+1 R13-1 R11-1`. Green diamond (D) axes and the
+orange/purple orbits reusing their indices are not part of this
+spec and are not named. Ports implement the mapping as data
+extracted from the Zomod manual axis guide / vZome Zomic naming
+convention; the index assignment itself is Ackel's.
+
 ## Panels and the alphabet
 
 A panel is a planar polygon whose edges are exact struts and which

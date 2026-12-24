@@ -17,6 +17,8 @@ pyzome/
   topology.py    mesh kernel / CAD API: Mesh, checks, exact coplanar
                  merge, self-intersection
   serialize.py   file IO only: vZome .mesh.json, legacy {k,f,v}
+  directions.py  Zomod/Zomic direction names (P/T/R axis indices,
+                 boundary words) for exact steps
   tests/         unit tests (seconds-fast, no solver)
 ```
 

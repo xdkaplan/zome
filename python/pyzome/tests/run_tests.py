@@ -12,7 +12,8 @@ sys.path.insert(0, os.path.dirname(__file__))
 def main():
     total = 0
     t0 = time.time()
-    for name in ("test_geometry", "test_topology", "test_serialize"):
+    for name in ("test_geometry", "test_topology", "test_serialize",
+                 "test_directions"):
         mod = importlib.import_module(name)
         for attr in sorted(dir(mod)):
             if attr.startswith("test_"):
